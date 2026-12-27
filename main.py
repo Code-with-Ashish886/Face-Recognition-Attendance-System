@@ -122,7 +122,7 @@ def psw():
             mess._show(title='Password Registered', message='New password was registered successfully!!')
             return
     password = tsd.askstring('Password', 'Enter Password', show='*')
-    if (password == "ashish@123"):
+    if (password == "password"):
         TrainImages()
     elif (password == None):
         pass
