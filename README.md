@@ -27,3 +27,16 @@ HELP OPTION IN MENUBAR:
 
 CHANGE PASSWORD OPTION:
 ![Screenshot (13)](https://user-images.githubusercontent.com/37211676/58502146-97539380-81a3-11e9-8536-0c68160ecc55.png)
+
+**Installation**
+1.Clone this repository.
+2.Install the required dependencies:
+  pip install -r requirements.txt
+3.Run the main Python file:
+  python main.py
+
+**Author**
+Ashish Vishwakarma
+
+**Project Purpose**
+Developed as a learning project to gain practical experience in Python programming and computer vision.
